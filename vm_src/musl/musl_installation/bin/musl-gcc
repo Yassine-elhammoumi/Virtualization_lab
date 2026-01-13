@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "${REALGCC:-gcc}" "$@" -specs "/home/bourmdaa/Documents/lab3/virtualization-lab/lab_3/vm_src/musl/musl_installation/lib/musl-gcc.specs"
